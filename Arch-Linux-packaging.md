@@ -11,7 +11,7 @@ The repository is publicly available, so anyone can clone it. To obtain write ac
 
 # Updating the package.
 
-1. Update your OS
+## Update your OS
 
 Update the OS to ensure you have the latest dev tools installed (`gcc`, `cmake`, etc) and the latest build configuration (`/etc/makepkg.conf` changes occasionally).
 
@@ -21,11 +21,11 @@ pacman -Syu
 
 Reboot if required.
 
-2. Edit `PKGBUILD`
+## Edit `PKGBUILD`
 
 Inside the slim-simulator git repository, edit `PKGBUILD` to set the `_gittag` variable to the SLiM git tag for the release. (For pre-release testing, comment out the `_gittag` line instead, which will use the latest git commit).
 
-3. Build
+## Build
 
 Build and install the package.
 ```
@@ -34,17 +34,17 @@ makepkg -si
 
 This will run the `slim` and `eidos` CLI tests before installing. Go grab a coffee or a lunch while waiting for the build.
 
-4. Fix the build if it fails
+### Fix the build if it fails
 
 This is rare, and the fixes typically apply to multiple OSes. So, check for issues (https://github.com/MesserLab/SLiM/issues/) that any other packagers have reported (make sure to look at recently closed issues too). Continue to the next step once the build has been resolved.
 
-5. Run `SLiMgui`
+## Run `SLiMgui`
 
 Run `SLiMgui` and check:
  * the version number under File->About SLiMgui.
- * that the pre-loaded example slim script runs successfully (just hit the play button).
+ * that the pre-loaded example SLiM script runs successfully (just hit the play button).
 
-6. Commit changes.
+## Commit changes.
 
 Update the `.SRCINFO` file with the latest info from the package that you built.
 ```
