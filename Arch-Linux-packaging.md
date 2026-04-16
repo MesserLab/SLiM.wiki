@@ -9,7 +9,7 @@ https://wiki.archlinux.org/title/PKGBUILD - More detail about the components of 
 
 The repository is publicly available, so anyone can clone it. To obtain write access, and to manage the AUR package page, one must have an AUR account (sign up at https://aur.archlinux.org) and then an existing maintainer must add your AUR user as a co-maintainer. Maintainers will see a [Manage Co-Maintainers](https://aur.archlinux.org/pkgbase/slim-simulator/comaintainers) link under "Package Actions" on the right hand side of the AUR package page.
 
-# Updating the package.
+# Updating the package
 
 ## Update your OS
 
@@ -44,7 +44,7 @@ Run `SLiMgui` and check:
  * the version number under File->About SLiMgui.
  * that the pre-loaded example SLiM script runs successfully (just hit the play button).
 
-## Commit changes.
+## Commit changes
 
 Update the `.SRCINFO` file with the latest info from the package that you built.
 ```
