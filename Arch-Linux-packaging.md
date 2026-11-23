@@ -1,9 +1,9 @@
 # Background
 
-https://aur.archlinux.org/packages/slim-simulator - The AUR (Arch Linux User Repository) package for SLiM.
-https://aur.archlinux.org/slim-simulator.git - The git repository for the Arch Linux SLiM package.
-https://wiki.archlinux.org/title/Creating_packages - Documentation for writing an Arch Linux package.
-https://wiki.archlinux.org/title/PKGBUILD - More detail about the components of a PKGBUILD file (this file specifies how the package is built).
+https://aur.archlinux.org/packages/slim-simulator - The AUR (Arch Linux User Repository) package for SLiM.<br>
+https://aur.archlinux.org/slim-simulator.git - The git repository for the Arch Linux SLiM package.<br>
+https://wiki.archlinux.org/title/Creating_packages - Documentation for writing an Arch Linux package.<br>
+https://wiki.archlinux.org/title/PKGBUILD - More detail about the components of a PKGBUILD file (this file specifies how the package is built).<br>
 
 # Git repository access
 
